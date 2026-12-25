@@ -6,6 +6,7 @@
 
 <p align="center">
   <a href="https://yiheng-guo.github.io/personal-website/">个人网站 / 作品集</a> ·
+  <a href="https://github.com/Yiheng-guo/fde-field-notes">FDE 实战手记</a> ·
   <a href="#selected-work--代表作品">代表作品</a> ·
   <a href="#open-source--开源与研究">开源 Skill</a> ·
   <a href="https://yiheng-guo.github.io/personal-website/#wechat">公众号 · O叶小恒O</a> ·
